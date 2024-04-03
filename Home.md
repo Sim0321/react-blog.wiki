@@ -15,6 +15,7 @@
 > - [기술적 의사결정](https://github.com/Sim0321/react-blog/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 
 ## 기능
+> - [주요기능](https://github.com/Sim0321/react-blog/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 > - [다크 모드]
 
 ## 이슈대응 및 기여

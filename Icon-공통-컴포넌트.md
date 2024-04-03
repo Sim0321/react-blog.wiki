@@ -50,4 +50,4 @@ export default function Icon({
   );
 }
 ```
-``` <Icon name='sun' size={30}/> ``` 이런식으로 사용할 수 있도록 구현
+``` <Icon name='IconSun' size={30}/> ``` 이런식으로 사용할 수 있도록 구현

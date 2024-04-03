@@ -16,7 +16,7 @@
 
 ## 기능
 > - [주요기능](https://github.com/Sim0321/react-blog/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
-> - [다크 모드]
+> - [다크 모드](https://github.com/Sim0321/react-blog/wiki/%EB%8B%A4%ED%81%AC-%EB%AA%A8%EB%93%9C)
 
 ## 이슈대응 및 기여
 > - [Icon 공통 컴포넌트]

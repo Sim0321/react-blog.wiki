@@ -1,7 +1,5 @@
 # React Blog
-
-## Home
-
+- [Home](https://github.com/Sim0321/react-blog/wiki)
 
 ## 소개
 - [[프로젝트소개]]
